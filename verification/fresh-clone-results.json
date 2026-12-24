@@ -1,0 +1,9 @@
+{
+  "project": "wolt-delivery-api",
+  "clone": "PASS",
+  "commit": "bf5c5e78bbcd43215d2b27a8074b0a07cc80715b",
+  "install": [
+    "."
+  ],
+  "privateFilesExcluded": "PASS"
+}
