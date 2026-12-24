@@ -1,0 +1,73 @@
+{
+  "checks": [
+    {
+      "name": "Server starts against isolated database",
+      "status": "PASS"
+    },
+    {
+      "name": "Register admin fixture",
+      "status": "PASS"
+    },
+    {
+      "name": "Login admin fixture",
+      "status": "PASS"
+    },
+    {
+      "name": "Register business fixture",
+      "status": "PASS"
+    },
+    {
+      "name": "Login business fixture",
+      "status": "PASS"
+    },
+    {
+      "name": "Register user fixture",
+      "status": "PASS"
+    },
+    {
+      "name": "Login user fixture",
+      "status": "PASS"
+    },
+    {
+      "name": "Create category",
+      "status": "PASS"
+    },
+    {
+      "name": "Business owner creates own business (historical regression)",
+      "status": "PASS"
+    },
+    {
+      "name": "Create product",
+      "status": "PASS"
+    },
+    {
+      "name": "Create address",
+      "status": "PASS"
+    },
+    {
+      "name": "Add item to cart",
+      "status": "PASS"
+    },
+    {
+      "name": "Read cart",
+      "status": "PASS"
+    },
+    {
+      "name": "Checkout from cart",
+      "status": "PASS"
+    },
+    {
+      "name": "Read own orders",
+      "status": "PASS"
+    },
+    {
+      "name": "Business accepts order",
+      "status": "PASS"
+    },
+    {
+      "name": "Read products",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}
